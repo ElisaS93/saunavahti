@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saunavahti</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://www.gstatic.com/charts/loader.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <header>
+            <h1>🔥 Saunavahti</h1>
+            <p class="subtitle">Saunan lämpötilan seuranta</p>
+        </header>
+
+        <section class="card temperature-card">
+
+            <h2>Saunan lämpötila</h2>
+
+            <p id="temperature">Ladataan...</p>
+            <p id="status"></p>
+            <p id="lastUpdate"></p>
+            <p id="connectionStatus">Tarkistetaan yhteyttä...</p>
+
+        </section>
+
+        <section class="card heating-card">
+
+            <h2>Sauna viimeksi lämmitetty</h2>
+            <p id="lastHeating">Ladataan...</p>
+
+        </section>
+
+        <section class="card history-card">
+
+            <h2>Lämpötilahistoria</h2>
+            <div id="temperatureChart"></div>
+
+        </section>
+
+        <footer>
+            IoT-saunavahti<br>
+            Elisa Salmi, 2026
+        </footer>
+
+    </main>
+
+</body>
+</html>
